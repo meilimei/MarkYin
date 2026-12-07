@@ -13,7 +13,8 @@
     "en": "museum in Beijing, China",
     "zh": "北京市东城区的博物馆",
     "ko": "중화인민공화국 베이징시의 국립박물관",
-    "fr": "musée situé à Pékin, Chine"
+    "fr": "musée situé à Pékin, Chine",
+    "es": "está ubicado en un flanco del lado oriental de la plaza de Tiananmen en Pekín, la capital de la República Popular de China"
   },
   "claims": {
     "country": "Q148",
@@ -27,5 +28,5 @@
     "author": "Shujianyang",
     "license": "CC0"
   },
-  "syncedAt": "2026-05-03T10:06:33.658Z"
+  "syncedAt": "2026-12-07T12:23:21.200Z"
 }
